@@ -1,0 +1,9 @@
+tensorflow>=2.13
+tensorflowjs
+kaggle
+split-folders
+Pillow
+matplotlib
+seaborn
+scikit-learn
+numpy
